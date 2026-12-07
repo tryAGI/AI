@@ -27,7 +27,7 @@
         <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="11.0.0" />
         <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
         <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
-        <PackageReference Include="ModelContextProtocol" Version="2.4.0" />
+        <PackageReference Include="ModelContextProtocol" Version="2.4.1" />
         <PackageReference Include="Octokit" Version="14.0.0" />
         <PackageReference Include="System.CommandLine" Version="3.0.0" />
 
