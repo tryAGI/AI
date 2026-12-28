@@ -20,7 +20,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="CliWrap" Version="3.12.0" />
+        <PackageReference Include="CliWrap" Version="3.12.1" />
         <PackageReference Include="Microsoft.Extensions.AI" Version="11.1.0" />
         <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="11.1.0" />
         <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.1" />
